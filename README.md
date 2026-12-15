@@ -1,0 +1,37 @@
+# IA by IsA : A la découverte de l'IA générative
+
+Aujourd'hui, je ne connais plus un développeur qui n'utilise pas l'IA…  
+Et pourtant, que savons-nous réellement de son fonctionnement ?  
+
+Avant de pouvoir accompagner mes étudiants dans cette (r)évolution, j'ai ressenti le besoin de comprendre, d'expérimenter et de prendre du recul.  
+
+De cette exploration est né ***IA by IsA***, un cycle de trois conférences pour partir à la découverte de l'IA générative.
+
+1. **Démystifions l'IA générative**
+Découvrir les concepts fondamentaux par la pratique, au fil des prompts.
+
+2. **Découvrons les grands mécanismes des LLM**
+Explorer ce qui se passe sous le capot, des tokens aux Transformers.  
+
+3. **L'IA générative et le développement logiciel**
+
+**Mon objectif ?** Démystifier l'IA générative, susciter la curiosité et développer l'esprit critique pour permettre à chacun d'utiliser son IA préférée de manière réfléchie.
+
+Ces supports sont le fruit de mes lectures, de mes expérimentations et de mes réflexions pédagogiques. Une remarque, une suggestion, une erreur à signaler ?
+N'hésitez pas à ouvrir une [Issue](https://github.com/iblasquez/ia-by-isa/issues)  !
+
+## Qui suis-je ?
+
+Enseignante-chercheuse à l'Université de Limoges, j'enseigne le génie logiciel à l'IUT du Limousin depuis plus de 25 ans. J'aime apprendre, expérimenter, transmettre et partager.  
+Adepte du TDD, du DDD et des Coding Dojos, passionnée par la pédagogie, je me retrouve aujourd'hui confrontée à une nouvelle question : comment former les développeurs de demain à l'heure de l'IA générative ?
+Fondatrice des journées \#iutAgile et du [LimouziCoDev](https://limouzico.dev/), le meetup craft du Limousin, je suis également engagée dans la médiation numérique et la promotion de la diversité dans les métiers du numérique.
+
+## Licence
+
+© 2026 Isabelle BLASQUEZ
+
+Sauf mention contraire, les supports pédagogiques de ce dépôt sont mis à disposition sous licence [Creative Commons Attribution – Utilisation non commerciale – Partage dans les mêmes conditions 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).
+
+[![Licence CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)
+
+[En savoir plus sur les licences Creative Commons](https://creativecommons.org/licenses/?lang=fr-FR)
