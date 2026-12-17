@@ -28,8 +28,8 @@ N'hésitez pas à ouvrir une [Issue](https://github.com/iblasquez/ia-by-isa/issu
 
 Enseignante-chercheuse à l'Université de Limoges, j'enseigne le génie logiciel à l'IUT du Limousin depuis plus de 25 ans.  
 J'aime apprendre, expérimenter, transmettre et partager.  
-Adepte du TDD, du DDD et des Coding Dojos, passionnée par la pédagogie, je m’interroge aujourd’hui sur la manière de former les développeurs de demain à l'heure de l’IA générative.  
-Fondatrice des journées \#iutAgile et du [LimouziCoDev](https://limouzico.dev/), le meetup craft du Limousin, je suis également engagée dans la médiation numérique et la promotion de la diversité dans les métiers du numérique.
+Adepte du développement logiciel agile et du software craft, je m'interroge aujourd'hui sur la manière de former les développeurs de demain à l'ère de l’intelligence artificielle générative.  
+Fondatrice des journées #iutAgile et du LimouziCoDev, la communauté craft en Limousin, je suis également engagée dans la vulgarisation scientifique et la promotion de la diversité dans les métiers du numérique.
 
 ## Licence
 
