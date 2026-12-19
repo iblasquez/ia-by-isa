@@ -13,10 +13,11 @@ Une approche interactive pour découvrir les concepts fondamentaux au fil des pr
 📄 [Support de la conférence (PDF)](./supports/Demystifions_IA_Generative.pdf)
 
 2. **Découvrons les grands mécanismes des LLM**  
-Explorer ce qui se passe sous le capot, des tokens aux   Transformers.  
+Explorer ce qui se passe sous le capot, des tokens aux Transformers.  
 🚧 Support en préparation
 
-3. **L'IA générative et le développement logiciel**  
+3. **L'IA générative et Pratiques d'ingénierie**  
+Prompt Engineering, Context Engineering, Harness Engineering  
 🚧 Support en préparation
 
 **Mon objectif ?** Démystifier l'IA générative, susciter la curiosité et développer l'esprit critique pour permettre à chacun d'utiliser son IA préférée de manière réfléchie.
